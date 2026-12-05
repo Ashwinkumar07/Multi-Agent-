@@ -1,0 +1,12 @@
+# Exclude local dev / oversized training datasets from Vercel bundle (250MB limit)
+.git/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.bat
+*.vbs
+README.md
+Task_files/major project.zip
+Task_files/major project/anomaly_detection/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Task_files/major project/anomaly_detection/test.csv
